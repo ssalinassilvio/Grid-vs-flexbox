@@ -95,13 +95,35 @@ body {
 }
 
 @media screen and (max-width: 900px) {
-	
+	.contenedor-conciertos {
+		grid-template-columns: repeat(2, 1fr);
+	}
 }
 
 @media screen and (max-width: 700px) {
-	
+	body {
+		flex-direction: column;
+	}
+
+	.contenedor {
+		grid-template-columns: 1fr;
+	}
 }
 
 @media screen and (max-width: 600px) {
+	.contenedor {
+		padding: 20px 0;
+	}
 
+	.contenedor-conciertos {
+		grid-template-columns: 1fr;
+	}
+
+	.card {
+		min-height: 180px;
+	}
+
+	.banner {
+		min-height: 300px;
+	}
 }

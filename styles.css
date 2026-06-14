@@ -100,13 +100,37 @@ body {
 }
 
 @media screen and (max-width: 900px) {
-	
+	.card {
+		width: calc(50% - 10px);
+	}
 }
 
 @media screen and (max-width: 700px) {
-	
+	body {
+		flex-direction: column;
+	}
+
+	.contenedor {
+		flex-direction: column;
+	}
+
+	.contenedor-conciertos,
+	.banner {
+		width: 100%;
+	}
 }
 
 @media screen and (max-width: 600px) {
+	.contenedor {
+		padding: 20px 0;
+	}
 
+	.card {
+		width: 100%;
+		min-height: 180px;
+	}
+
+	.banner {
+		min-height: 300px;
+	}
 }
